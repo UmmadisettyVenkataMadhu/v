@@ -28,6 +28,8 @@ This program was developed as part of **Task 2** of the **Java Developer Interns
 
    
 **Learning Outcomes**
+
+
 This task helped reinforce key Java fundamentals:
 
 - Object-Oriented Programming (OOP)
