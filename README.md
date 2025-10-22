@@ -25,6 +25,8 @@ This program was developed as part of **Task 2** of the **Java Developer Interns
 4. Run the program
    java StudentRecordSystem
 5. Follow the on-screen menu to manage student data.
+
+   
 **Learning Outcomes**
 This task helped reinforce key Java fundamentals:
 
